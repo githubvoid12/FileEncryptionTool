@@ -26,7 +26,7 @@ Lahore Garrison University - Intro to Cyber Security (Lab) - Topic 3: File Encry
 Linux (Fedora, Ubuntu, Kali):
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/githubvoid12/FileEncryptionTool.git
 cd FileEncryptionTool/Source
 python3 -m venv .venv
 source .venv/bin/activate
@@ -37,7 +37,7 @@ python main.py
 Windows (PowerShell or CMD):
 
 ```bat
-git clone <your-repository-url>
+git clone https://github.com/githubvoid12/FileEncryptionTool.git
 cd FileEncryptionTool\Source
 python -m venv .venv
 .venv\Scripts\activate
